@@ -1,0 +1,16 @@
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\bin\Debug\net8.0-windows\DragonBridge3D_Studio.exe
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\bin\Debug\net8.0-windows\DragonBridge3D_Studio.deps.json
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\bin\Debug\net8.0-windows\DragonBridge3D_Studio.runtimeconfig.json
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\bin\Debug\net8.0-windows\DragonBridge3D_Studio.dll
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\bin\Debug\net8.0-windows\DragonBridge3D_Studio.pdb
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\obj\Debug\net8.0-windows\DragonBridge3D_Studio.GeneratedMSBuildEditorConfig.editorconfig
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\obj\Debug\net8.0-windows\DragonBridge3D_Studio.AssemblyInfoInputs.cache
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\obj\Debug\net8.0-windows\DragonBridge3D_Studio.AssemblyInfo.cs
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\obj\Debug\net8.0-windows\DragonBridge3D_Studio.csproj.CoreCompileInputs.cache
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\obj\Debug\net8.0-windows\DragonBridge3D_Studio.dll
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\obj\Debug\net8.0-windows\refint\DragonBridge3D_Studio.dll
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\obj\Debug\net8.0-windows\DragonBridge3D_Studio.pdb
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\obj\Debug\net8.0-windows\DragonBridge3D_Studio.genruntimeconfig.cache
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\obj\Debug\net8.0-windows\ref\DragonBridge3D_Studio.dll
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\obj\Debug\net8.0-windows\DragonBridge3D_Studio.MainForm.resources
+D:\luu D\DragonBridge3D_Studio\DragonBridge3D_Studio\obj\Debug\net8.0-windows\DragonBridge3D_Studio.csproj.GenerateResource.cache
